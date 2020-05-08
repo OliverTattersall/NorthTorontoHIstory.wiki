@@ -1,0 +1,1 @@
+Added checking to make sure inputs are not empty.
